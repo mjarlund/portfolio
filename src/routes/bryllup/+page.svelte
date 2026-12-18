@@ -36,6 +36,7 @@
 			<a href="#info">Program</a>
 			<a href="#hotels">Overnatning</a>
 			<a href="#wishlist">Ønskeliste</a>
+			<a href="#allergener">Allergener</a>
 			<a href="#svar">Svar</a>
 		</nav>
 	</header>
@@ -148,6 +149,19 @@
 			href="https://onskeskyen.dk/da/wishlists/huYTDYqxgvvFNcwG?sharedBy=WI6ccvrcyTgbILdC&utm_source=shortlink&utm_id=ezymsa"
 			target="_blank"
 			rel="noopener noreferrer">Se ønskelisten</a
+		>
+	</section>
+
+	<!-- ================= ALLERGENS ================= -->
+	<section id="allergener" class="wrap narrow">
+		<h2>Allergener</h2>
+		<hr class="rule" />
+		<p>
+			Har I allergier eller andre hensyn, vi skal tage højde for i maden, så skriv til os
+			senest den 10. april 2027. Så giver vi beskeden videre til køkkenet.
+		</p>
+		<a class="button caps" href="mailto:{site.email}?subject=Allergener%20til%20brylluppet"
+			>Skriv til os</a
 		>
 	</section>
 
