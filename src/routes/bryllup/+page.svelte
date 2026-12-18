@@ -36,7 +36,6 @@
 			<a href="#info">Program</a>
 			<a href="#hotels">Overnatning</a>
 			<a href="#wishlist">Ønskeliste</a>
-			<a href="#allergener">Allergener</a>
 			<a href="#svar">Svar</a>
 		</nav>
 	</header>
@@ -152,19 +151,6 @@
 		>
 	</section>
 
-	<!-- ================= ALLERGENS ================= -->
-	<section id="allergener" class="wrap narrow">
-		<h2>Allergener</h2>
-		<hr class="rule" />
-		<p>
-			Har I allergier eller andre hensyn, vi skal tage højde for i maden, så skriv til os
-			senest den 10. april 2027. Så giver vi beskeden videre til køkkenet.
-		</p>
-		<a class="button caps" href="mailto:{site.email}?subject=Allergener%20til%20brylluppet"
-			>Skriv til os</a
-		>
-	</section>
-
 	<!-- ================= REPLY ================= -->
 	<section id="svar" class="wrap narrow">
 		<h2>Svar</h2>
@@ -174,6 +160,13 @@
 			Giv os besked, om I kommer. Skriv eller ring til en af os, som I plejer. Det gælder
 			også, hvis I har spørgsmål.
 		</p>
+		<p>
+			Har I allergier eller andre hensyn, vi skal tage højde for i maden, så skriv det gerne
+			med i svaret. Så giver vi beskeden videre til køkkenet.
+		</p>
+		<a class="button caps" href="mailto:{site.email}?subject=Bryllup%2022.%20maj%202027"
+			>Skriv til os</a
+		>
 	</section>
 
 	<footer class="wrap">
