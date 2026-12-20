@@ -34,6 +34,7 @@
 		<p class="caps date">Lørdag den 22. maj 2027</p>
 		<nav class="quicklinks" aria-label="Genveje">
 			<a href="#info">Program</a>
+			<a href="#indslag">Indslag</a>
 			<a href="#hotels">Overnatning</a>
 			<a href="#wishlist">Ønskeliste</a>
 			<a href="#svar">Svar</a>
@@ -91,6 +92,21 @@
 			</a>
 		</div>
 		<p class="dresscode">Påklædning: festtøj</p>
+	</section>
+
+	<!-- ================= INDSLAG ================= -->
+	<section id="indslag" class="wrap narrow">
+		<h2>Indslag</h2>
+		<hr class="rule" />
+		<p>
+			Har du lyst til at holde tale eller lave et indslag til festen, så kontakt vores
+			toastmaster.
+		</p>
+		<p>
+			Magnus Jarlund, Mikkels bror<br />
+			<a href="tel:+4561151155">+45 61 15 11 55</a>
+		</p>
+		<a class="button caps" href="tel:+4561151155">Ring til Magnus</a>
 	</section>
 
 	<!-- ================= STAY ================= -->
