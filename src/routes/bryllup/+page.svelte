@@ -103,7 +103,7 @@
 			toastmaster.
 		</p>
 		<p>
-			Magnus Jarlund, Mikkels bror<br />
+			Magnus Jarlund<br />
 			<a href="tel:+4561151155">+45 61 15 11 55</a>
 		</p>
 		<a class="button caps" href="tel:+4561151155">Ring til Magnus</a>
